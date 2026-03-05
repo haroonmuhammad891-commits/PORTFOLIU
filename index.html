@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Haroon | Full-Stack Developer & SaaS Engineer</title>
+    <meta name="description"
+        content="Muhammad Haroon - Engineering scalable SaaS products, custom browser extensions, and powerful WordPress solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Background Elements for Premium Feel -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar transition-all" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Haroon<span class="accent">.</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Work</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary nav-cta">Let's Talk</a>
+            <button class="menu-btn" id="menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero container" id="home">
+        <div class="hero-content reveal-left">
+            <div class="badge fade-in-up">Open to new projects</div>
+            <h1 class="hero-title float-anim">
+                Hi, I'm <br><span class="stylish-name text-gradient">Muhammad Haroon</span><span class="accent">.</span>
+            </h1>
+
+            <div class="hero-details fade-in-up delay-1">
+                <ul class="role-list float-alt">
+                    <li><i data-lucide="check-circle" class="icon-xs accent"></i> Full-Stack Web Developer</li>
+                    <li><i data-lucide="check-circle" class="icon-xs accent"></i> SaaS Developer</li>
+                    <li><i data-lucide="check-circle" class="icon-xs accent"></i> Browser Extension Creator</li>
+                    <li><i data-lucide="check-circle" class="icon-xs accent"></i> WordPress Expert</li>
+                </ul>
+                <p class="hero-subtitle">
+                    Turning complex business problems into high-performance web applications and seamless digital
+                    experiences for businesses, startups, and agencies.
+                </p>
+            </div>
+
+            <div class="hero-btns fade-in-up delay-2">
+                <a href="#portfolio" class="btn btn-primary btn-glow">
+                    View My Work <i data-lucide="arrow-right" class="icon-sm"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline float-anim">Let's Talk</a>
+            </div>
+            <div class="metrics fade-in-up delay-3">
+                <div class="metric-item">
+                    <h3 class="text-gradient float-anim">SaaS</h3>
+                    <p>Development</p>
+                </div>
+                <div class="metric-item">
+                    <h3 class="text-gradient float-alt">Extensions</h3>
+                    <p>Custom Built</p>
+                </div>
+                <div class="metric-item">
+                    <h3 class="text-gradient float-anim">WordPress</h3>
+                    <p>Expertise</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image-wrapper reveal-right delay-2">
+            <div class="profile-img-container float-anim">
+                <div class="img-glow-overlay"></div>
+                <!-- User's attached profile picture goes here -->
+                <img src="profile.jpg" alt="Muhammad Haroon" class="profile-img"
+                    onerror="this.src='https://via.placeholder.com/400x500/07090f/00f0ff?text=Rename+image+to+profile.jpg'">
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services container section-padding" id="services">
+        <div class="section-header reveal">
+            <h2 class="section-title">My <span class="text-gradient">Expertise</span></h2>
+            <p class="section-desc">Delivering custom software solutions combining modern technologies with robust
+                architecture.</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- SaaS -->
+            <div class="service-card glass reveal-delay-1">
+                <div class="service-icon icon-blue">
+                    <i data-lucide="layout-dashboard"></i>
+                </div>
+                <h3 class="service-title">SaaS Development</h3>
+                <p class="service-text">Building full-stack, scalable web software and intelligent dashboards tailored
+                    to your business needs.</p>
+            </div>
+            <!-- Extensions -->
+            <div class="service-card glass reveal-delay-2">
+                <div class="service-icon icon-green">
+                    <i data-lucide="chrome"></i>
+                </div>
+                <h3 class="service-title">Browser Extensions</h3>
+                <p class="service-text">Developing custom Chrome and Firefox extensions for workflow automation and data
+                    extraction.</p>
+            </div>
+            <!-- WordPress -->
+            <div class="service-card glass reveal-delay-3">
+                <div class="service-icon icon-blue">
+                    <i data-lucide="monitor-smartphone"></i>
+                </div>
+                <h3 class="service-title">WordPress Development</h3>
+                <p class="service-text">Crafting custom WordPress themes, complex website architecture, and advanced
+                    performance optimization.</p>
+            </div>
+            <!-- Plugin Dev -->
+            <div class="service-card glass reveal delay-4 float-anim">
+                <div class="service-icon icon-green">
+                    <i data-lucide="blocks"></i>
+                </div>
+                <h3 class="service-title">Plugin Development</h3>
+                <p class="service-text">Creating custom WP plugins to add bespoke functionality and integrate seamlessly
+                    with third-party APIs.</p>
+            </div>
+            <!-- Software Dev -->
+            <div class="service-card glass reveal delay-5 float-alt">
+                <div class="service-icon icon-blue">
+                    <i data-lucide="code"></i>
+                </div>
+                <h3 class="service-title">Software Development</h3>
+                <p class="service-text">Building robust, scalable desktop and web-based applications that solve
+                    intricate business problems effectively.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Websites Section -->
+    <section class="live-websites container section-padding" id="live-websites">
+        <div class="section-header reveal">
+            <h2 class="section-title">Live & <span class="text-gradient">Active</span> Websites</h2>
+            <p class="section-desc">Check out my fully functional, deployed websites currently live on the web.</p>
+        </div>
+
+        <div class="portfolio-grid">
+            <!-- Website 1: SkillSnap -->
+            <div class="project-card glass reveal-left float-anim">
+                <div class="project-image-wrapper">
+                    <img src="skillsnap.png" alt="SkillSnap Preview" class="project-image-img"
+                        style="object-position: top;"
+                        onerror="this.src='https://via.placeholder.com/600x400/07090f/00f0ff?text=SkillSnap+Image+Needed'">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">SkillSnap Web App</h3>
+                    <p class="project-desc">A modern, professional platform built for the SkillSnap agency with dynamic
+                        UI and responsive design.</p>
+                    <div class="tech-stack">
+                        <span class="tag">Web App</span>
+                        <span class="tag">Responsive Design</span>
+                    </div>
+                    <a href="https://sk-ebon-omega.vercel.app/" target="_blank" class="project-link"
+                        style="margin-top: auto;">
+                        Visit Website <i data-lucide="external-link" class="icon-sm"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Website 2: M.A AL-HAYYA -->
+            <div class="project-card glass reveal-right float-alt delay-1">
+                <div class="project-image-wrapper">
+                    <img src="al-hayya.png" alt="M.A AL-HAYYA Preview" class="project-image-img"
+                        style="object-position: top;">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">M.A AL-HAYYA Store</h3>
+                    <p class="project-desc">A premium Islamic luxury e-commerce platform featuring an elegant black and
+                        gold aesthetic.</p>
+                    <div class="tech-stack">
+                        <span class="tag">E-Commerce</span>
+                        <span class="tag">Luxury Aesthetic</span>
+                    </div>
+                    <a href="https://al-hayya.vercel.app/" target="_blank" class="project-link"
+                        style="margin-top: auto;">
+                        Visit Website <i data-lucide="external-link" class="icon-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio container section-padding" id="portfolio">
+        <div class="section-header reveal">
+            <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+            <p class="section-desc">A selection of my recent works and digital products.</p>
+        </div>
+
+        <div class="portfolio-grid">
+            <!-- Project 1: SaaS -->
+            <div class="project-card glass reveal-left float-anim">
+                <div class="project-image-wrapper">
+                    <img src="saas.png" alt="SaaS Application Preview" class="project-image-img">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Enterprise Analytics Dashboard</h3>
+                    <p class="project-desc">A comprehensive SaaS platform providing real-time data visualization and
+                        analytics for B2B clients.</p>
+                    <div class="tech-stack">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                    <button class="project-link float-alt btn-project" data-img="saas.png">View Project / Live Demo <i
+                            data-lucide="external-link" class="icon-sm"></i></button>
+                </div>
+            </div>
+
+            <!-- Project 2: Extension -->
+            <div class="project-card glass reveal float-alt delay-1">
+                <div class="project-image-wrapper">
+                    <img src="extension.png" alt="Browser Extension Preview" class="project-image-img">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Smart Data Extractor</h3>
+                    <p class="project-desc">A customized Chrome extension for automated B2B lead generation and web
+                        scraping workflow enhancement.</p>
+                    <div class="tech-stack">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Chrome API</span>
+                        <span class="tag">HTML/CSS</span>
+                    </div>
+                    <button class="project-link float-anim btn-project" data-img="extension.png">View Project / Live
+                        Demo <i data-lucide="external-link" class="icon-sm"></i></button>
+                </div>
+            </div>
+
+            <!-- Project 3: WP -->
+            <div class="project-card glass reveal-right float-anim delay-2">
+                <div class="project-image-wrapper">
+                    <img src="wp.png" alt="WordPress Theme Preview" class="project-image-img">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">E-commerce Marketplace Theme</h3>
+                    <p class="project-desc">A high-performance custom WordPress theme integrated with bespoke plugins
+                        for a custom vendor marketplace.</p>
+                    <div class="tech-stack">
+                        <span class="tag">PHP</span>
+                        <span class="tag">WordPress</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <button class="project-link float-alt btn-project" data-img="wp.png">View Project / Live Demo <i
+                            data-lucide="external-link" class="icon-sm"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about container section-padding" id="about">
+        <div class="about-grid">
+            <div class="about-content reveal">
+                <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+                <h3 class="about-role">Full-Stack Web Developer & Consultant</h3>
+                <p class="about-text">
+                    I specialize in bridging the gap between design and robust engineering. With deep expertise across
+                    modern JavaScript frameworks and the WordPress ecosystem, I craft digital products that look
+                    beautiful and perform exceptionally.
+                </p>
+                <p class="about-text">
+                    Whether it's building a scalable SaaS from the ground up, writing efficiency-boosting browser
+                    extensions, or designing bespoke WordPress themes, my goal is to deliver software that solves real
+                    business problems.
+                </p>
+            </div>
+
+            <div class="skills-wrapper reveal delay-1 glass p-all">
+                <h3 class="skills-title">Technical Arsenal</h3>
+
+                <div class="skill-group">
+                    <div class="skill-header">
+                        <span>JavaScript / ES6+</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <div class="skill-header">
+                        <span>PHP & WordPress</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress"
+                            style="width: 90%; background: linear-gradient(90deg, var(--accent-blue), #5E92E5);"></div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <div class="skill-header">
+                        <span>React & Node.js</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <div class="skill-header">
+                        <span>HTML/CSS & UI Design</span>
+                        <span>98%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 98%"></div>
+                    </div>
+                </div>
+
+                <div class="tech-tags mt-4">
+                    <span class="tag">Chrome Extensions</span>
+                    <span class="tag">TailwindCSS</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">API Integration</span>
+                    <span class="tag">Git</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section class="contact section-padding" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info reveal">
+                <h2 class="section-title">Ready to <span class="text-gradient">Collaborate?</span></h2>
+                <p class="section-desc">Have a project in mind or just want to say hi? Drop me a message.</p>
+
+                <div class="social-links mt-4">
+                    <a href="https://www.linkedin.com/in/muhammad-haroon-9999a7397" target="_blank"
+                        class="social-btn glass"><i data-lucide="linkedin"></i></a>
+                    <a href="https://x.com/NexGenSaaSLabs" target="_blank" class="social-btn glass"><i
+                            data-lucide="twitter"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=qadri4765@gmail.com" target="_blank"
+                        class="social-btn glass"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-image-wrapper reveal delay-1 float-anim" style="padding: 1rem;">
+                <img src="coding.png" alt="Coding Work"
+                    style="width: 100%; height: auto; border-radius: 20px; box-shadow: 0 10px 40px -10px rgba(0, 240, 255, 0.2); object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Muhammad Haroon. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal-overlay hidden">
+        <div class="modal-content glass">
+            <button class="close-modal" id="closeModal"><i data-lucide="x"></i></button>
+            <div class="modal-image-wrapper">
+                <img id="modalImage" src="" alt="Project Preview">
+            </div>
+            <div class="modal-text">
+                <h3 class="text-gradient">Under Development <i data-lucide="settings" class="icon-sm animate-spin"
+                        style="display:inline-block;"></i></h3>
+                <p>This project is currently being polished. Check back soon for the live version!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
